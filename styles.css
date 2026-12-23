@@ -1,0 +1,68 @@
+* {
+	margin: 2px;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: rosybrown;
+}
+
+#obrazek3 {
+	width: 280px;
+	position: absolute;
+	right: 20px;
+} 
+
+#obrazek2 {
+	width: 320px;
+	position: absolute;
+	right: 120px;
+}
+
+#obrazek {
+	width: 280px;
+	position: absolute;
+    left: 50px;
+}
+
+h3 {
+	text-align: center;
+}
+
+h1 {
+	text-align: center;
+	margin-bottom: 50px;
+}
+
+
+/* Kontejner, který drží čtverečky hezky vedle sebe */
+        .krizovka-radek {
+            display: flex;
+            gap: 5px; /* Mezera mezi čtverečky */
+            margin-left: 100px;
+            justify-content: center;
+        }
+
+        /* Vzhled jednoho čtverečku */
+        .policko {
+            width: 45px;
+            height: 45px;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+
+            border: 2px solid #333;
+            border-radius: 5px;
+        }
+
+
+
+        /* Volitelné: Zvýraznění tajenky jinou barvou */
+        .tajenka {
+            background-color: #ffe066;
+        }
+
+        .mezera {
+        	width: 30px; 
+        }
